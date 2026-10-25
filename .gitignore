@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.DS_Store
+
+# Local data, base model and secrets
+data/
+models/
+.env
+.env.*
+!.env.example
+
+# Experiment artifacts (reproducible)
+reports/**/lora_adapter/
+reports/**/*.parquet
+reports/**/*.sig
+reports/**/*.pt
+reports/**/*.log
+reports/**/.decider_features.checkpoint.jsonl
